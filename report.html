@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Issue - EcoReport</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/report.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        <h2>EcoReport</h2>
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="report.html">Report Issue</a>
+    </div>
+</nav>
+
+<div class="report-container">
+
+    <h2>Report Environmental Issue</h2>
+
+    <form id="reportForm">
+
+        <label>Issue Title</label>
+        <input type="text" placeholder="Enter issue title" required>
+
+        <label>Pollution Type</label>
+        <select required>
+            <option value="">Select Type</option>
+            <option>Air Pollution</option>
+            <option>Water Pollution</option>
+            <option>Waste Dumping</option>
+            <option>Noise Pollution</option>
+        </select>
+
+        <label>Description</label>
+        <textarea rows="5" placeholder="Describe the issue"></textarea>
+
+        <label>Location</label>
+        <input type="text" placeholder="Enter location">
+
+        <label>Upload Image</label>
+        <input type="file">
+
+        <button type="submit">
+            Submit Report
+        </button>
+
+    </form>
+
+</div>
+
+<script src="js/report.js"></script>
+
+</body>
+</html>
